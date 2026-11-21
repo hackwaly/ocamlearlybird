@@ -31,6 +31,22 @@ jobs:
           - 4.13.x
           - 4.12.x
 
+        exclude:
+          - os: ubuntu-latest
+            ocaml-compiler: 4.12.x
+          - os: ubuntu-latest
+            ocaml-compiler: 4.13.x
+          - os: ubuntu-latest
+            ocaml-compiler: 5.0.x
+
+        include:
+          - os: ubuntu-24.04
+            ocaml-compiler: 4.12.x
+          - os: ubuntu-24.04
+            ocaml-compiler: 4.13.x
+          - os: ubuntu-24.04
+            ocaml-compiler: 5.0.x
+
     runs-on: ${{ matrix.os }}
 
     steps:
